@@ -43,7 +43,7 @@ h1, h2, h3, p { margin-top: 0; }
   border-bottom: 1px solid rgba(255,255,255,.17);
 }
 .ops-brand { display: inline-flex; flex: 0 0 auto; align-items: center; }
-.ops-brand img { width: 166px; display: block; }
+.ops-brand img { width: 166px; display: block; background: #fff; border-radius: 8px; padding: 5px 9px; }
 .ops-main-nav { display: flex; align-items: center; gap: clamp(10px, 1.8vw, 22px); }
 .ops-main-nav a {
   padding: 11px 0;
