@@ -31,3 +31,11 @@ Never put passwords in this repository. They live only in GitHub Secrets.
 The first deploy uploads everything and leaves a `.ftp-deploy-sync-state.json`
 file on the server; later deploys use it to upload only what changed. Deleting
 that file forces a full re-upload.
+
+## Contact form
+
+`contact.html` posts to `contact.php`, which emails each enquiry using Bluehost's
+PHP mail. It is **not switched on yet**: open `contact.php`, set `$recipient` to the
+inbox that should receive enquiries (and ideally `$from_address` to a mailbox on
+the site's own domain), then commit and push. Until then visitors see a polite
+"being set up" message and nothing is lost silently.
