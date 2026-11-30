@@ -591,6 +591,13 @@ window.AGE_TL = {
   "Istasyong Pinoy fuel tanker fleet": "Fuel tanker fleet ng Istasyong Pinoy",
   "Fuel tanker at a loading and storage facility": "Fuel tanker sa pasilidad ng pagkakarga at imbakan",
 
+  // ---------- Shared header and footer ----------
+  "Contact us": "Makipag-ugnayan",
+  "Open menu": "Buksan ang menu",
+  "Close menu": "Isara ang menu",
+  "Work with us": "Makipagtulungan",
+  "© 2026 Alliance Green Energy": "© 2026 Alliance Green Energy",
+
   // ---------- Language toggle ----------
   "Language": "Wika"
 };

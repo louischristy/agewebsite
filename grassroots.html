@@ -10,7 +10,7 @@
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=2">
   <style>
     :root{--teal:#12A594;--teal-deep:#0C5856;--teal-ink:#063F3F;--tint:#E0F8F3;--orange:#F76B15;--ink:#21201C;--muted:#6A716C;--paper:#FDFDFC;--surface:#F7F9F8;--line:#DDE7E2;--serif:Georgia,"Times New Roman",serif;--sans:Inter,Arial,sans-serif;--max:1240px;--pad:clamp(24px,5vw,84px);--shadow:0 18px 48px rgba(6,63,63,.12);--radius:20px;--caps:.12em}
-  </style>
+  .shell:not(.card){padding-left:var(--pad)!important;padding-right:var(--pad)!important}@media (max-width:860px){.shell:not(.card){padding-left:22px!important;padding-right:22px!important}}</style>
   <style id="skywork-design-shared">
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.55}a{color:inherit;text-decoration:none}.shell{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}.site-header{height:86px;display:flex;align-items:center;justify-content:space-between;gap:24px;border-bottom:1px solid rgba(255,255,255,.18);position:relative;z-index:5}.brand{display:flex;align-items:center}.brand img{width:175px;height:auto;display:block}.nav{display:flex;align-items:center;gap:25px;font-size:12px;font-weight:700;letter-spacing:.055em;text-transform:uppercase}.nav a{opacity:.78;padding:10px 0;border-bottom:2px solid transparent;transition:.2s}.nav a:hover,.nav a:focus-visible,.nav a[aria-current=page]{opacity:1;border-color:var(--orange);outline:none}.button{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 21px;border:1px solid var(--teal);background:var(--teal);color:#fff;font:700 12px var(--sans);letter-spacing:.07em;text-transform:uppercase;transition:.2s;cursor:pointer}.button:hover,.button:focus-visible{background:var(--teal-deep);border-color:var(--teal-deep);transform:translateY(-2px);outline:none}.button.alt{background:transparent;color:var(--teal-deep);border-color:currentColor}.eyebrow{font-size:11px;line-height:1.2;font-weight:800;letter-spacing:var(--caps);text-transform:uppercase;color:var(--orange)}h1,h2,h3,p{margin-top:0}.display{font-family:var(--serif);font-weight:400;letter-spacing:-.045em;line-height:.94}.lead{font-size:18px;line-height:1.6;color:var(--muted);max-width:570px}.card{background:#fff;border:1px solid var(--line);box-shadow:0 8px 24px rgba(6,63,63,.05);border-radius:var(--radius)}.site-footer{padding:30px var(--pad);background:var(--teal-ink);color:#fff;font-size:12px}.footer-inner{max-width:var(--max);margin:auto;display:flex;justify-content:space-between;gap:20px;align-items:center}.footer-mark{color:#9BEADD;font-weight:800;letter-spacing:.08em;text-transform:uppercase}@media(max-width:860px){.site-header{height:72px}.nav{gap:12px;font-size:10px}.nav a:nth-child(3),.nav a:nth-child(4){display:none}.brand img{width:132px}.shell{padding:0 24px}.footer-inner{display:block}.footer-inner>*+*{margin-top:10px}}
   </style>
@@ -74,11 +74,22 @@
   .loop-item.is-selected{background:var(--teal);border-color:var(--teal);color:#fff;box-shadow:0 14px 30px rgba(6,63,63,.16)}
   .loop-item.is-selected span{color:#fff}
 </style>
+  <link rel="stylesheet" href="site.css?v=2">
 </head>
 <body>
-  <div class="grassroots-page" id="top">
-    <header class="shell site-header"><a class="brand" href="home.html" aria-label="Alliance Green Energy home"><img src="assets/age-logo.png" alt="Alliance Green Energy"></a><nav class="nav" aria-label="Primary"><a data-nav-key="home" href="home.html">Home</a><a data-nav-key="why-now" href="why-age.html">Why AGE</a><a data-nav-key="hybrid-hub" href="hybrid-energy-hub.html">Hub</a><a data-nav-key="configurations" href="configurations.html">Configurations</a><a data-nav-key="grassroots" aria-current="page" href="grassroots.html">Grassroots</a><a data-nav-key="impact-growth" href="impact-growth.html">Impact &amp; Growth</a><a data-nav-key="build-with-us" href="build-with-us.html">Build With Us</a></nav></header>
-    <main id="grassroots">
+  <header class="age-header">
+  <div class="age-header-inner">
+    <a class="age-logo" href="home.html" aria-label="Alliance Green Energy home"><img src="assets/age-logo.png" alt="Alliance Green Energy" width="187" height="83"></a>
+    <nav class="age-nav" id="age-nav" aria-label="Primary navigation"><a href="home.html" class="age-nav-extra">Home</a><a href="why-age.html">Why AGE</a><a href="hybrid-energy-hub.html">Hub</a><a href="configurations.html">Configurations</a><a href="grassroots.html" aria-current="page">Grassroots</a><a href="impact-growth.html">Impact &amp; Growth</a><a href="build-with-us.html">Build With Us</a><a href="age-logistics.html">Operations</a><a href="partnerships.html" class="age-nav-extra">Partnerships</a><a href="where-we-start.html" class="age-nav-extra">Where We Start</a><a href="contact.html" class="age-nav-extra">Contact</a></nav>
+    <div class="age-actions">
+      <div class="age-lang" role="group" aria-label="Language"></div>
+      <a class="age-cta" href="contact.html">Contact us</a>
+      <button class="age-menu-btn" type="button" aria-expanded="false" aria-controls="age-nav" aria-label="Open menu"><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="grassroots-page" id="top">
+<main id="grassroots">
       <section class="hero" aria-labelledby="grassroots-title">
         <figure class="slot">
           <img src="assets/grassroots-members.jpg" alt="Diverse Filipino cooperative members meeting outdoors near tricycles and a small energy hub in optimistic natural light">
@@ -137,9 +148,17 @@
         </div>
       </section>
     </main>
-    <footer class="site-footer"><div class="footer-inner"><span class="footer-mark">Alliance Green Energy</span><span>Energy transition, built with communities.</span><span>© 2026 AGE</span></div></footer>
+</div>
+<footer class="age-footer">
+  <div class="age-footer-inner">
+    <div class="age-footer-brand"><img src="assets/age-logo.png" alt="Alliance Green Energy" width="187" height="83"><p>Energy transition, built with communities.</p></div>
+    <div><h2>Explore</h2><ul><li><a href="home.html">Home</a></li><li><a href="why-age.html">Why AGE</a></li><li><a href="hybrid-energy-hub.html">Hybrid Energy Hub</a></li><li><a href="configurations.html">Product Configurations</a></li><li><a href="grassroots.html">Grassroots</a></li><li><a href="impact-growth.html">Impact &amp; Growth</a></li></ul></div>
+    <div><h2>Work with us</h2><ul><li><a href="build-with-us.html">Build With Us</a></li><li><a href="partnerships.html">Partnerships</a></li><li><a href="where-we-start.html">Where We Start</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    <div><h2>Operations</h2><ul><li><a href="cooperative-depot.html">Cooperative Depot</a></li><li><a href="cooperative-mobility.html">Cooperative Mobility</a></li><li><a href="age-logistics.html">AGE Logistics</a></li><li><a href="ip-tanker-fleet.html">Istasyong Pinoy Tanker Fleet</a></li></ul></div>
   </div>
-<script src="site-nav.js"></script><script src="lang-tl.js?v=1"></script>
-<script src="lang-toggle.js?v=1"></script>
+  <div class="age-footer-bottom"><span>© 2026 Alliance Green Energy</span><span>Powered by Istasyong Pinoy</span></div>
+</footer>
+<script src="site-nav.js?v=2"></script><script src="lang-tl.js?v=2"></script>
+<script src="lang-toggle.js?v=2"></script>
 </body>
 </html>

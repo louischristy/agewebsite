@@ -21,16 +21,21 @@
   .metric:not(.is-open) .metric-definition{opacity:0!important;visibility:hidden;transform:translateY(7px)}
   .metric.is-open .metric-definition{opacity:1!important;visibility:visible;transform:translateY(0)}
 </style>
+  <link rel="stylesheet" href="site.css?v=2">
 </head>
 <body>
-  <header class="shell site-header">
-    <a class="brand" href="home.html" aria-label="Alliance Green Energy home"><img src="assets/age-logo.png" alt="Alliance Green Energy"></a>
-    <nav class="site-nav" aria-label="Primary navigation">
-      <a href="home.html" data-nav-key="home">Home</a><a href="why-age.html" data-nav-key="why-age">Why AGE</a><a href="hybrid-energy-hub.html" data-nav-key="hub">Hub</a><a href="configurations.html" data-nav-key="configurations">Configurations</a><a href="grassroots.html" data-nav-key="grassroots">Grassroots</a><a href="impact-growth.html" data-nav-key="impact-growth" aria-current="page">Impact &amp; Growth</a><a href="build-with-us.html" data-nav-key="build">Build With Us</a>
-    </nav>
-    <a class="button" href="#reporting">Our approach</a>
-  </header>
-  <main class="page-main" id="top">
+<header class="age-header">
+  <div class="age-header-inner">
+    <a class="age-logo" href="home.html" aria-label="Alliance Green Energy home"><img src="assets/age-logo.png" alt="Alliance Green Energy" width="187" height="83"></a>
+    <nav class="age-nav" id="age-nav" aria-label="Primary navigation"><a href="home.html" class="age-nav-extra">Home</a><a href="why-age.html">Why AGE</a><a href="hybrid-energy-hub.html">Hub</a><a href="configurations.html">Configurations</a><a href="grassroots.html">Grassroots</a><a href="impact-growth.html" aria-current="page">Impact &amp; Growth</a><a href="build-with-us.html">Build With Us</a><a href="age-logistics.html">Operations</a><a href="partnerships.html" class="age-nav-extra">Partnerships</a><a href="where-we-start.html" class="age-nav-extra">Where We Start</a><a href="contact.html" class="age-nav-extra">Contact</a></nav>
+    <div class="age-actions">
+      <div class="age-lang" role="group" aria-label="Language"></div>
+      <a class="age-cta" href="contact.html">Contact us</a>
+      <button class="age-menu-btn" type="button" aria-expanded="false" aria-controls="age-nav" aria-label="Open menu"><span></span></button>
+    </div>
+  </div>
+</header>
+<main class="page-main" id="top">
     <section class="hero" aria-labelledby="page-title">
       <figure class="hero-media">
         <img src="assets/impact-leader.jpg" alt="A Filipino cooperative leader and community members reviewing solar and electric vehicle infrastructure">
@@ -63,8 +68,16 @@
       <div><p>Baselines, targets, and reporting cadence are set during the engagement phase—alongside the people who will use the infrastructure and steward its benefits.</p><div class="engagement-list"><div><b>Baselines</b><span>Agreed before delivery begins.</span></div><div><b>Targets</b><span>Set to fit the project context.</span></div><div><b>Cadence</b><span>Reported in a shared rhythm.</span></div></div></div>
     </section>
   </main>
-  <footer class="site-footer"><div class="shell footer-row"><div><p class="footer-name">Alliance Green Energy</p><p class="footer-copy">Energy transition, built with communities.</p></div><p class="footer-meta">© 2026 AGE.</p></div></footer>
-<script src="site-nav.js"></script><script src="lang-tl.js?v=1"></script>
-<script src="lang-toggle.js?v=1"></script>
+<footer class="age-footer">
+  <div class="age-footer-inner">
+    <div class="age-footer-brand"><img src="assets/age-logo.png" alt="Alliance Green Energy" width="187" height="83"><p>Energy transition, built with communities.</p></div>
+    <div><h2>Explore</h2><ul><li><a href="home.html">Home</a></li><li><a href="why-age.html">Why AGE</a></li><li><a href="hybrid-energy-hub.html">Hybrid Energy Hub</a></li><li><a href="configurations.html">Product Configurations</a></li><li><a href="grassroots.html">Grassroots</a></li><li><a href="impact-growth.html">Impact &amp; Growth</a></li></ul></div>
+    <div><h2>Work with us</h2><ul><li><a href="build-with-us.html">Build With Us</a></li><li><a href="partnerships.html">Partnerships</a></li><li><a href="where-we-start.html">Where We Start</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    <div><h2>Operations</h2><ul><li><a href="cooperative-depot.html">Cooperative Depot</a></li><li><a href="cooperative-mobility.html">Cooperative Mobility</a></li><li><a href="age-logistics.html">AGE Logistics</a></li><li><a href="ip-tanker-fleet.html">Istasyong Pinoy Tanker Fleet</a></li></ul></div>
+  </div>
+  <div class="age-footer-bottom"><span>© 2026 Alliance Green Energy</span><span>Powered by Istasyong Pinoy</span></div>
+</footer>
+<script src="site-nav.js?v=2"></script><script src="lang-tl.js?v=2"></script>
+<script src="lang-toggle.js?v=2"></script>
 </body>
 </html>

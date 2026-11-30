@@ -124,3 +124,19 @@
     });
   });
 })();
+
+// Phone / tablet menu button for the shared header.
+(() => {
+  const header = document.querySelector(".age-header");
+  const btn = header && header.querySelector(".age-menu-btn");
+  if (!btn) return;
+  const setOpen = (open) => {
+    header.classList.toggle("age-menu-open", open);
+    btn.setAttribute("aria-expanded", String(open));
+    btn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+  };
+  btn.addEventListener("click", () => setOpen(!header.classList.contains("age-menu-open")));
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") setOpen(false); });
+  document.addEventListener("click", (e) => { if (!header.contains(e.target)) setOpen(false); });
+  header.querySelectorAll(".age-nav a").forEach((a) => a.addEventListener("click", () => setOpen(false)));
+})();

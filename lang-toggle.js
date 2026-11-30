@@ -46,11 +46,11 @@
       if (!SKIP.test(root.parentNode && root.parentNode.nodeName)) translateText(root);
       return;
     }
-    if (root.nodeType !== 1 || SKIP.test(root.nodeName) || root.closest(".lang-bar")) return;
+    if (root.nodeType !== 1 || SKIP.test(root.nodeName) || root.closest(".lang-bar, .age-lang")) return;
     translateAttrs(root);
     const tw = document.createTreeWalker(root, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {
       acceptNode: (n) => {
-        if (n.nodeType === 1) return SKIP.test(n.nodeName) || n.classList.contains("lang-bar") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT;
+        if (n.nodeType === 1) return SKIP.test(n.nodeName) || (n.classList.contains("lang-bar") || n.classList.contains("age-lang")) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT;
         return NodeFilter.FILTER_ACCEPT;
       }
     });
@@ -94,30 +94,30 @@
     current = lang;
     if (lang === "tl") toTagalog(); else toEnglish();
     if (save) { try { localStorage.setItem(KEY, lang); } catch (e) {} }
-    document.querySelectorAll(".lang-bar button").forEach((b) => {
+    document.querySelectorAll(".lang-bar button, .age-lang button").forEach((b) => {
       b.setAttribute("aria-pressed", String(b.dataset.lang === lang));
     });
   }
 
-  // ----- The bar -----
-  const style = document.createElement("style");
-  style.textContent =
-    ".lang-bar{background:#063F3F;color:#E0F8F3;font:600 12px/1 Inter,Arial,sans-serif;display:flex;justify-content:flex-end;align-items:center;gap:4px;padding:6px clamp(16px,5vw,84px);position:relative;z-index:50}" +
-    ".lang-bar span{opacity:.75;margin-right:6px}" +
-    ".lang-bar button{background:transparent;color:inherit;border:1px solid rgba(224,248,243,.35);border-radius:999px;padding:5px 11px;font:inherit;cursor:pointer}" +
-    ".lang-bar button[aria-pressed=true]{background:#E0F8F3;color:#063F3F;border-color:#E0F8F3}" +
-    ".lang-bar button:focus-visible{outline:2px solid #F76B15;outline-offset:2px}";
-  document.head.appendChild(style);
-
-  const bar = document.createElement("div");
-  bar.className = "lang-bar";
-  bar.setAttribute("role", "group");
-  bar.setAttribute("aria-label", "Language / Wika");
+  // ----- The switch: inside the shared header if present, else a top bar -----
+  const slot = document.querySelector(".age-lang");
+  let bar = slot;
+  if (!slot) {
+    const style = document.createElement("style");
+    style.textContent =
+      ".lang-bar{background:#063F3F;color:#E0F8F3;font:600 12px/1 Inter,Arial,sans-serif;display:flex;justify-content:flex-end;align-items:center;gap:4px;padding:6px clamp(16px,5vw,84px)}" +
+      ".lang-bar button{background:transparent;color:inherit;border:1px solid rgba(224,248,243,.35);border-radius:999px;padding:5px 11px;font:inherit;cursor:pointer}" +
+      ".lang-bar button[aria-pressed=true]{background:#E0F8F3;color:#063F3F}";
+    document.head.appendChild(style);
+    bar = document.createElement("div");
+    bar.className = "lang-bar";
+    bar.setAttribute("role", "group");
+    bar.setAttribute("aria-label", "Language");
+    document.body.insertBefore(bar, document.body.firstChild);
+  }
   bar.innerHTML =
-    '<span aria-hidden="true">🌐</span>' +
-    '<button type="button" data-lang="en" lang="en" aria-pressed="true">English</button>' +
-    '<button type="button" data-lang="tl" lang="tl" aria-pressed="false">Tagalog</button>';
-  document.body.insertBefore(bar, document.body.firstChild);
+    '<button type="button" data-lang="en" lang="en" aria-pressed="true" title="English">EN</button>' +
+    '<button type="button" data-lang="tl" lang="tl" aria-pressed="false" title="Tagalog">TL</button>';
   bar.addEventListener("click", (e) => {
     const b = e.target.closest("button[data-lang]");
     if (b) setLang(b.dataset.lang, true);

@@ -61,18 +61,21 @@
       .region-table th{font-size:9px}.region-table td{padding:12px 5px}.region-table td:nth-child(n+2){font-size:16px}.corridor-copy{padding:29px 25px}.slot{min-height:225px}
     }
   </style>
+  <link rel="stylesheet" href="site.css?v=2">
 </head>
 <body>
-  <header class="shell site-header">
-    <a class="brand" href="home.html" aria-label="Alliance Green Energy home">
-      <img src="assets/age-logo.png" alt="Alliance Green Energy">
-    </a>
-    <nav class="site-nav" aria-label="Primary navigation">
-      <a href="home.html">Home</a><a href="why-age.html">Why AGE</a><a href="hybrid-energy-hub.html">Hub</a><a href="configurations.html">Configurations</a><a href="grassroots.html">Grassroots</a><a href="impact-growth.html">Impact &amp; Growth</a><a href="build-with-us.html">Build With Us</a>
-    </nav>
-  </header>
-
-  <main id="top">
+<header class="age-header">
+  <div class="age-header-inner">
+    <a class="age-logo" href="home.html" aria-label="Alliance Green Energy home"><img src="assets/age-logo.png" alt="Alliance Green Energy" width="187" height="83"></a>
+    <nav class="age-nav" id="age-nav" aria-label="Primary navigation"><a href="home.html" class="age-nav-extra">Home</a><a href="why-age.html">Why AGE</a><a href="hybrid-energy-hub.html">Hub</a><a href="configurations.html">Configurations</a><a href="grassroots.html">Grassroots</a><a href="impact-growth.html">Impact &amp; Growth</a><a href="build-with-us.html">Build With Us</a><a href="age-logistics.html">Operations</a><a href="partnerships.html" class="age-nav-extra">Partnerships</a><a href="where-we-start.html" class="age-nav-extra" aria-current="page">Where We Start</a><a href="contact.html" class="age-nav-extra">Contact</a></nav>
+    <div class="age-actions">
+      <div class="age-lang" role="group" aria-label="Language"></div>
+      <a class="age-cta" href="contact.html">Contact us</a>
+      <button class="age-menu-btn" type="button" aria-expanded="false" aria-controls="age-nav" aria-label="Open menu"><span></span></button>
+    </div>
+  </div>
+</header>
+<main id="top">
     <section class="shell intro" aria-labelledby="page-title">
       <div class="intro-grid">
         <div>
@@ -136,14 +139,7 @@
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="shell footer-grid">
-      <div><div class="footer-brand">Alliance Green Energy</div><p class="footer-copy">Energy transition, built with communities.</p></div>
-      <p class="copyright">© 2026 AGE.</p>
-    </div>
-  </footer>
-
-  <script>
+<script>
     (() => {
       const rows = [...document.querySelectorAll('[data-region]')];
       const markers = [...document.querySelectorAll('[data-marker]')];
@@ -171,7 +167,16 @@
       });
     })();
   </script>
-<script src="site-nav.js"></script><script src="lang-tl.js?v=1"></script>
-<script src="lang-toggle.js?v=1"></script>
+<footer class="age-footer">
+  <div class="age-footer-inner">
+    <div class="age-footer-brand"><img src="assets/age-logo.png" alt="Alliance Green Energy" width="187" height="83"><p>Energy transition, built with communities.</p></div>
+    <div><h2>Explore</h2><ul><li><a href="home.html">Home</a></li><li><a href="why-age.html">Why AGE</a></li><li><a href="hybrid-energy-hub.html">Hybrid Energy Hub</a></li><li><a href="configurations.html">Product Configurations</a></li><li><a href="grassroots.html">Grassroots</a></li><li><a href="impact-growth.html">Impact &amp; Growth</a></li></ul></div>
+    <div><h2>Work with us</h2><ul><li><a href="build-with-us.html">Build With Us</a></li><li><a href="partnerships.html">Partnerships</a></li><li><a href="where-we-start.html">Where We Start</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    <div><h2>Operations</h2><ul><li><a href="cooperative-depot.html">Cooperative Depot</a></li><li><a href="cooperative-mobility.html">Cooperative Mobility</a></li><li><a href="age-logistics.html">AGE Logistics</a></li><li><a href="ip-tanker-fleet.html">Istasyong Pinoy Tanker Fleet</a></li></ul></div>
+  </div>
+  <div class="age-footer-bottom"><span>© 2026 Alliance Green Energy</span><span>Powered by Istasyong Pinoy</span></div>
+</footer>
+<script src="site-nav.js?v=2"></script><script src="lang-tl.js?v=2"></script>
+<script src="lang-toggle.js?v=2"></script>
 </body>
 </html>
