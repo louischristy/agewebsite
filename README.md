@@ -1,0 +1,33 @@
+# Alliance Green Energy website
+
+Static HTML site (no build step). Open `home.html` in a browser to preview, or run
+`python3 -m http.server` in this folder and visit http://localhost:8000.
+
+## How deployment works
+
+Every push to `main` runs `.github/workflows/deploy.yml`, which uploads only the
+changed files to Bluehost over FTPS. You can also run it by hand from the
+**Actions** tab ("Deploy to Bluehost" → "Run workflow").
+
+## One-time setup
+
+1. **Create an FTP account in Bluehost.** cPanel → Files → FTP Accounts. Give it a
+   strong password and point its directory at the site's web root (usually
+   `public_html`, or `public_html/<subfolder>` for an add-on domain).
+2. **Add the repository secrets in GitHub.** Repo → Settings → Secrets and
+   variables → Actions → New repository secret:
+
+   | Secret | Value |
+   |---|---|
+   | `FTP_SERVER` | Your FTP host, e.g. `ftp.yourdomain.com` or the server IP shown in cPanel |
+   | `FTP_USERNAME` | The full FTP username, e.g. `deploy@yourdomain.com` |
+   | `FTP_PASSWORD` | That account's password |
+   | `FTP_SERVER_DIR` | Optional. Remote folder with a trailing slash. Defaults to `public_html/`. If the FTP account's home **is** the web root, set this to `./` |
+
+3. Push to `main` (or run the workflow manually) and check the Actions log.
+
+Never put passwords in this repository. They live only in GitHub Secrets.
+
+The first deploy uploads everything and leaves a `.ftp-deploy-sync-state.json`
+file on the server; later deploys use it to upload only what changed. Deleting
+that file forces a full re-upload.
