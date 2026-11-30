@@ -39,3 +39,11 @@ PHP mail. It is **not switched on yet**: open `contact.php`, set `$recipient` to
 inbox that should receive enquiries (and ideally `$from_address` to a mailbox on
 the site's own domain), then commit and push. Until then visitors see a polite
 "being set up" message and nothing is lost silently.
+
+## English / Tagalog toggle
+
+A bar at the top of every page switches languages. `lang-toggle.js` swaps page
+text using the dictionary in `lang-tl.js` (English text → Tagalog). To correct a
+translation, edit the right-hand value in `lang-tl.js`. When you add or change
+English text on a page, add a matching line there, or that text stays in English.
+The Tagalog is a draft and should be reviewed by a native speaker.
