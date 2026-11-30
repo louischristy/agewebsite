@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grassroots — Alliance Green Energy</title>
+  <style>
+    :root{--teal:#12A594;--teal-deep:#0C5856;--teal-ink:#063F3F;--tint:#E0F8F3;--orange:#F76B15;--ink:#21201C;--muted:#6A716C;--paper:#FDFDFC;--surface:#F7F9F8;--line:#DDE7E2;--serif:Georgia,"Times New Roman",serif;--sans:Inter,Arial,sans-serif;--max:1240px;--pad:clamp(24px,5vw,84px);--shadow:0 18px 48px rgba(6,63,63,.12);--radius:20px;--caps:.12em}
+  </style>
+  <style id="skywork-design-shared">
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.55}a{color:inherit;text-decoration:none}.shell{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}.site-header{height:86px;display:flex;align-items:center;justify-content:space-between;gap:24px;border-bottom:1px solid rgba(255,255,255,.18);position:relative;z-index:5}.brand{display:flex;align-items:center}.brand img{width:175px;height:auto;display:block}.nav{display:flex;align-items:center;gap:25px;font-size:12px;font-weight:700;letter-spacing:.055em;text-transform:uppercase}.nav a{opacity:.78;padding:10px 0;border-bottom:2px solid transparent;transition:.2s}.nav a:hover,.nav a:focus-visible,.nav a[aria-current=page]{opacity:1;border-color:var(--orange);outline:none}.button{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 21px;border:1px solid var(--teal);background:var(--teal);color:#fff;font:700 12px var(--sans);letter-spacing:.07em;text-transform:uppercase;transition:.2s;cursor:pointer}.button:hover,.button:focus-visible{background:var(--teal-deep);border-color:var(--teal-deep);transform:translateY(-2px);outline:none}.button.alt{background:transparent;color:var(--teal-deep);border-color:currentColor}.eyebrow{font-size:11px;line-height:1.2;font-weight:800;letter-spacing:var(--caps);text-transform:uppercase;color:var(--orange)}h1,h2,h3,p{margin-top:0}.display{font-family:var(--serif);font-weight:400;letter-spacing:-.045em;line-height:.94}.lead{font-size:18px;line-height:1.6;color:var(--muted);max-width:570px}.card{background:#fff;border:1px solid var(--line);box-shadow:0 8px 24px rgba(6,63,63,.05);border-radius:var(--radius)}.site-footer{padding:30px var(--pad);background:var(--teal-ink);color:#fff;font-size:12px}.footer-inner{max-width:var(--max);margin:auto;display:flex;justify-content:space-between;gap:20px;align-items:center}.footer-mark{color:#9BEADD;font-weight:800;letter-spacing:.08em;text-transform:uppercase}@media(max-width:860px){.site-header{height:72px}.nav{gap:12px;font-size:10px}.nav a:nth-child(3),.nav a:nth-child(4){display:none}.brand img{width:132px}.shell{padding:0 24px}.footer-inner{display:block}.footer-inner>*+*{margin-top:10px}}
+  </style>
+  <style>
+    .grassroots-page{overflow:hidden;background:#f8faf7}
+    .grassroots-page .site-header{border-bottom-color:rgba(12,88,86,.16)}
+    .hero{position:relative;min-height:600px;display:grid;align-items:end;background:var(--teal-ink);color:#fff}
+    .hero .slot{position:absolute;inset:0;z-index:0}
+    .slot{margin:0;display:block;line-height:0;overflow:hidden}
+    .slot img{display:block;width:100%;height:100%;object-fit:cover}
+    .hero .slot:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,63,63,.92) 0%,rgba(6,63,63,.72) 37%,rgba(6,63,63,.16) 70%,rgba(6,63,63,.05) 100%)}
+    .hero-copy{position:relative;z-index:1;padding:84px var(--pad) 88px;max-width:780px;margin-left:max(0px,calc((100% - var(--max))/2))}
+    .hero-copy .eyebrow{color:#9beadd;margin-bottom:20px}
+    .hero h1{max-width:700px;margin-bottom:25px;font-size:clamp(54px,7vw,102px);line-height:.98}
+    .hero .lead{color:#edf9f6;max-width:510px}
+    .hero-note{display:flex;align-items:center;gap:12px;margin-top:34px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+    .hero-note:before{content:"";width:46px;height:1px;background:var(--orange)}
+    .intro{padding:104px var(--pad) 74px;background:var(--paper)}
+    .intro-inner{max-width:var(--max);margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) 1.08fr;gap:clamp(40px,8vw,126px);align-items:end}
+    .intro h2{font-size:clamp(38px,4.4vw,64px);margin-bottom:0;color:var(--teal-ink)}
+    .intro p:last-child{margin-bottom:0}
+    .loop-section{padding:36px var(--pad) 128px;background:var(--paper)}
+    .loop-wrap{max-width:var(--max);margin:0 auto;display:grid;grid-template-columns:minmax(450px,1.15fr) minmax(290px,.85fr);gap:clamp(40px,7vw,110px);align-items:center}
+    .value-loop{width:min(620px,100%);aspect-ratio:1;margin:auto;position:relative;border:1px solid rgba(18,165,148,.28);border-radius:50%;background:radial-gradient(circle at center,#fff 0 28%,transparent 28.4%),radial-gradient(circle at center,rgba(224,248,243,.75) 0 51%,transparent 51.4%)}
+    .value-loop:before{content:"";position:absolute;inset:18%;border:1px dashed rgba(12,88,86,.32);border-radius:50%}
+    .loop-core{position:absolute;inset:34%;display:flex;align-items:center;justify-content:center;z-index:1;border-radius:50%;padding:22px;background:var(--teal-ink);color:#fff;text-align:center;font-family:var(--serif);font-size:clamp(20px,2.1vw,28px);line-height:1.05}
+    .loop-item{position:absolute;z-index:2;width:170px;min-height:112px;padding:16px 14px 13px;border:1px solid var(--line);border-radius:14px;background:#fff;color:var(--ink);box-shadow:0 10px 26px rgba(6,63,63,.09);font:700 14px/1.25 var(--sans);text-align:left;cursor:pointer;transition:transform .2s,background .2s,border-color .2s,color .2s;appearance:none}
+    .loop-item:hover,.loop-item:focus-visible{transform:translateY(-5px);background:var(--teal);border-color:var(--teal);color:#fff;outline:3px solid rgba(247,107,21,.45);outline-offset:3px}
+    .loop-item span{display:block;margin-bottom:7px;color:var(--orange);font-size:11px;letter-spacing:.11em}
+    .loop-item:hover span,.loop-item:focus-visible span{color:#fff}
+    .item-1{top:2%;left:50%;transform:translateX(-50%)}.item-1:hover,.item-1:focus-visible{transform:translateX(-50%) translateY(-5px)}
+    .item-2{top:27%;right:0}.item-3{bottom:4%;right:9%}.item-4{bottom:4%;left:9%}.item-5{top:27%;left:0}
+    .benefit-panel{min-height:334px;padding:34px;background:var(--teal-ink);color:#fff;display:flex;flex-direction:column;justify-content:end}
+    .benefit-panel .eyebrow{color:#9beadd}
+    .benefit-panel h3{margin:16px 0 14px;font:400 clamp(30px,3vw,45px)/1.03 var(--serif);letter-spacing:-.035em}
+    .benefit-panel p{margin:0;color:#d7efeb}
+    .benefit-panel strong{display:inline-block;margin-top:27px;color:var(--orange);font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+    .loop-item:focus-visible~.benefit-panel strong,.loop-item:hover~.benefit-panel strong{color:#fff}
+    .commerce{display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr);min-height:510px;background:var(--tint)}
+    .commerce-copy{padding:clamp(58px,8vw,122px) var(--pad);display:flex;flex-direction:column;justify-content:center}
+    .commerce-copy-inner{max-width:480px;margin-left:auto;margin-right:clamp(0px,5vw,70px)}
+    .commerce h2{margin-bottom:22px;font-size:clamp(42px,4.8vw,70px);color:var(--teal-ink)}
+    .commerce .slot{min-height:510px}
+    .commerce .slot img{object-position:center}
+    .commerce .slot{position:relative}
+    .commerce .slot:after{content:"";position:absolute;inset:auto 0 0;height:18%;background:linear-gradient(transparent,rgba(6,63,63,.32))}
+    .reinvest{min-height:580px;padding:82px var(--pad);display:flex;align-items:center;background:var(--orange);color:#fff}
+    .reinvest-inner{max-width:var(--max);width:100%;margin:0 auto;display:grid;grid-template-columns:.72fr 1.28fr;gap:clamp(42px,10vw,170px);align-items:end}
+    .reinvest .eyebrow{color:var(--teal-ink)}
+    .reinvest h2{margin:0;font-size:clamp(56px,7.4vw,112px);line-height:.92;max-width:850px}
+    .reinvest p{margin:0 0 8px;color:#fff7f0;font-size:17px;line-height:1.6;max-width:360px}
+    @media(max-width:860px){
+      .hero{min-height:580px}.hero-copy{margin-left:0;padding:170px 24px 62px}.hero h1{font-size:clamp(48px,15vw,72px)}
+      .hero .slot img{object-position:62% center}.intro{padding:68px 24px 42px}.intro-inner{grid-template-columns:1fr;gap:22px}
+      .loop-section{padding:20px 24px 76px}.loop-wrap{grid-template-columns:1fr;gap:30px}.value-loop{aspect-ratio:auto;border:0;border-radius:0;background:none;display:grid;gap:12px}.value-loop:before,.loop-core{display:none}
+      .loop-item{position:relative;inset:auto!important;transform:none!important;width:100%;min-height:0;border-radius:0;padding:18px 18px 17px}.loop-item:hover,.loop-item:focus-visible{transform:none!important}.loop-item span{display:inline-block;margin:0 12px 0 0}
+      .benefit-panel{min-height:250px;padding:28px}.commerce{grid-template-columns:1fr}.commerce-copy{padding:70px 24px 42px}.commerce-copy-inner{margin:0}.commerce .slot{min-height:330px}.reinvest{min-height:520px;padding:70px 24px}.reinvest-inner{grid-template-columns:1fr;gap:38px}.reinvest h2{font-size:clamp(54px,15vw,84px)}
+    }
+  </style>
+<style>
+  .loop-item.is-selected{background:var(--teal);border-color:var(--teal);color:#fff;box-shadow:0 14px 30px rgba(6,63,63,.16)}
+  .loop-item.is-selected span{color:#fff}
+</style>
+</head>
+<body>
+  <div class="grassroots-page" id="top">
+    <header class="shell site-header"><a class="brand" href="home.html" aria-label="Alliance Green Energy home"><img src="assets/age-logo.png" alt="Alliance Green Energy"></a><nav class="nav" aria-label="Primary"><a data-nav-key="home" href="home.html">Home</a><a data-nav-key="why-now" href="why-age.html">Why AGE</a><a data-nav-key="hybrid-hub" href="hybrid-energy-hub.html">Hub</a><a data-nav-key="configurations" href="configurations.html">Configurations</a><a data-nav-key="grassroots" aria-current="page" href="grassroots.html">Grassroots</a><a data-nav-key="impact-growth" href="impact-growth.html">Impact &amp; Growth</a><a data-nav-key="build-with-us" href="build-with-us.html">Build With Us</a></nav></header>
+    <main id="grassroots">
+      <section class="hero" aria-labelledby="grassroots-title">
+        <figure class="slot">
+          <img src="assets/grassroots-members.png" alt="Diverse Filipino cooperative members meeting outdoors near tricycles and a small energy hub in optimistic natural light">
+        </figure>
+        <div class="hero-copy">
+          <p class="eyebrow">Community ownership</p>
+          <h1 class="display" id="grassroots-title">Value that flows to people and place</h1>
+          <p class="lead">A cooperative model is built to keep access, knowledge, and opportunity close to the communities that make mobility work.</p>
+          <p class="hero-note">Locally held, visibly shared</p>
+        </div>
+      </section>
+      <section class="intro" aria-labelledby="loop-heading">
+        <div class="intro-inner">
+          <p class="eyebrow">A value loop, not a one-way transaction</p>
+          <h2 class="display" id="loop-heading">Every service strengthens the next.</h2>
+          <p class="lead">Reliable energy is the starting point. What matters is how its value moves through a cooperative: into member livelihoods, transparent decisions, and services that make everyday work easier.</p>
+        </div>
+      </section>
+      <section class="loop-section" aria-label="Community value loop">
+        <div class="loop-wrap">
+          <div class="value-loop">
+            <div class="loop-core">Cooperative<br>value loop</div>
+            <button class="loop-item item-1" type="button"><span>01</span>Affordable access</button>
+            <button class="loop-item item-2" type="button"><span>02</span>Local operations &amp; jobs</button>
+            <button class="loop-item item-3" type="button"><span>03</span>Member productivity</button>
+            <button class="loop-item item-4" type="button"><span>04</span>Transparent records &amp; governance</button>
+            <button class="loop-item item-5" type="button"><span>05</span>Reinvestment into cooperative services</button>
+          </div>
+          <aside class="benefit-panel card" aria-live="polite">
+            <p class="eyebrow">Explore a benefit</p>
+            <h3>Keep the benefit close to home.</h3>
+            <p>Each link creates a practical reason for members to stay involved: lower friction today, stronger shared capacity tomorrow.</p>
+            <strong>Built to circulate</strong>
+          </aside>
+        </div>
+      </section>
+      <section class="commerce" aria-labelledby="commerce-heading">
+        <div class="commerce-copy">
+          <div class="commerce-copy-inner">
+            <p class="eyebrow">More reliable days</p>
+            <h2 class="display" id="commerce-heading">Energy that supports the work around it.</h2>
+            <p class="lead">When local commerce can plan around dependable service, small businesses and member enterprises gain more room to serve, sell, and grow.</p>
+          </div>
+        </div>
+        <figure class="slot">
+          <img src="assets/grassroots-commerce.png" alt="A Filipino small business owner and cooperative commerce activity using reliable local energy">
+        </figure>
+      </section>
+      <section class="reinvest" aria-labelledby="reinvest-heading">
+        <div class="reinvest-inner">
+          <div>
+            <p class="eyebrow">The return is visible</p>
+            <p>It can show up in member services, safer operations, shared tools, and the next local opportunity.</p>
+          </div>
+          <h2 class="display" id="reinvest-heading">Value earned locally returns to strengthen the cooperative.</h2>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer"><div class="footer-inner"><span class="footer-mark">Alliance Green Energy</span><span>Energy transition, built with communities.</span><span>© 2026 AGE</span></div></footer>
+  </div>
+<script src="site-nav.js"></script></body>
+</html>

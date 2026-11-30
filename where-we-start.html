@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Where We Start — Alliance Green Energy</title>
+  <style id="skywork-design-shared">
+    :root{--teal:#12A594;--teal-deep:#0C5856;--teal-ink:#063F3F;--tint:#E0F8F3;--orange:#F76B15;--ink:#21201C;--muted:#6A716C;--paper:#FDFDFC;--surface:#F7F9F8;--line:#DDE7E2;--serif:Georgia,"Times New Roman",serif;--sans:Inter,Arial,sans-serif;--max:1240px;--pad:clamp(24px,5vw,84px);--shadow:0 18px 48px rgba(6,63,63,.12);--radius:20px;--caps:.12em}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.5} a{color:inherit;text-decoration:none} button{font:inherit} .shell{width:min(var(--max),calc(100% - (var(--pad) * 2)));margin-inline:auto}.site-header{min-height:86px;display:flex;align-items:center;justify-content:space-between;gap:24px;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;flex:0 0 auto}.brand img{display:block;width:175px;height:auto;max-height:46px;object-fit:contain;object-position:left center}.site-nav{display:flex;align-items:center;justify-content:flex-end;gap:clamp(12px,1.7vw,25px);font-size:10px;letter-spacing:var(--caps);line-height:1.2;text-transform:uppercase;font-weight:700}.site-nav a{padding:8px 0;border-bottom:2px solid transparent}.site-nav a:hover{color:var(--teal-deep);border-color:var(--teal)}.button{display:inline-flex;align-items:center;justify-content:center;min-height:43px;padding:0 18px;border:1px solid var(--teal-deep);border-radius:999px;background:var(--teal-deep);color:#fff;font-size:12px;font-weight:800;letter-spacing:.04em}.button:hover{background:var(--teal-ink)}a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-offset:3px}.display{font-family:var(--serif);font-weight:400;letter-spacing:-.035em}.lead{color:var(--muted);font-size:18px;line-height:1.62}.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}.site-footer{margin-top:88px;padding:48px 0;background:var(--teal-deep);color:#fff}.footer-grid{display:flex;align-items:end;justify-content:space-between;gap:28px}.footer-brand{font-family:var(--serif);font-size:26px;letter-spacing:-.02em}.footer-copy{margin:7px 0 0;color:#c9ece7;font-size:14px}.copyright{margin:0;color:#c9ece7;font-size:12px}@media (max-width:860px){.site-header{min-height:auto;padding:18px 0;align-items:flex-start}.brand img{width:150px}.site-nav{gap:10px;flex-wrap:wrap;justify-content:flex-end;font-size:9px}.footer-grid{align-items:flex-start;flex-direction:column}.site-footer{margin-top:56px;padding:36px 0}}
+  </style>
+  <style>
+    .eyebrow{margin:0 0 18px;color:var(--teal-deep);font-size:11px;font-weight:800;letter-spacing:var(--caps);text-transform:uppercase}
+    .intro{padding:64px 0 46px}
+    .intro-grid{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(270px,.62fr);gap:42px;align-items:end}
+    h1{max-width:700px;margin:0;font-size:clamp(51px,6vw,88px);line-height:.99}
+    .intro .lead{max-width:455px;margin:0 0 5px}
+    .micro-note{margin:14px 0 0;color:var(--muted);font-size:12px}
+    .evidence{padding:20px 0 0}
+    .evidence-grid{display:grid;grid-template-columns:minmax(0,52fr) minmax(0,48fr);overflow:hidden}
+    .map-panel{position:relative;min-height:485px;padding:33px 35px 28px;background:var(--teal-ink);color:#fff}
+    .panel-title{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:0;color:#d2faf2;font-size:11px;font-weight:800;letter-spacing:var(--caps);text-transform:uppercase}
+    .map-note{margin:0;color:#a9d9d3;font-size:11px}
+    .territory-map{display:block;width:100%;height:390px;margin:8px 0 0;overflow:visible}
+    .territory-map .network{stroke:#5ccabb;stroke-width:1;stroke-dasharray:4 6;opacity:.48}
+    .territory-map .cluster{fill:#b0f2e8;opacity:.35}
+    .territory-map .place-label{fill:#fff;font-family:Arial,sans-serif;font-size:14px;font-weight:700}
+    .territory-map .place-meta{fill:#aadbd5;font-family:Arial,sans-serif;font-size:11px}
+    .territory-map .marker{cursor:pointer;transition:transform .2s ease}
+    .territory-map .marker circle:first-child{fill:var(--orange);stroke:#fff;stroke-width:2}
+    .territory-map .marker circle:last-child{fill:#fff;opacity:.25}
+    .territory-map .marker.is-linked circle:first-child,.territory-map .marker:hover circle:first-child{fill:#fff;stroke:var(--orange);stroke-width:5}
+    .data-panel{padding:33px 35px 28px;background:#fff}
+    .data-panel h2{margin:11px 0 4px;font-family:var(--serif);font-size:31px;font-weight:400;letter-spacing:-.025em;line-height:1.1}
+    .data-panel .panel-copy{margin:0 0 21px;color:var(--muted);font-size:14px}
+    .region-table{width:100%;border-collapse:collapse;text-align:left}
+    .region-table caption{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+    .region-table th{padding:0 8px 9px;color:var(--muted);font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+    .region-table th:nth-child(n+2),.region-table td:nth-child(n+2){text-align:right}
+    .region-table tbody tr{border-top:1px solid var(--line);transition:background .18s ease,box-shadow .18s ease}
+    .region-table tbody tr.is-linked,.region-table tbody tr:hover{background:var(--tint);box-shadow:inset 4px 0 var(--orange)}
+    .region-table td{padding:14px 8px;font-size:13px;vertical-align:middle}
+    .region-table td:nth-child(n+2){font-size:18px;font-weight:800;color:var(--teal-ink);letter-spacing:-.035em}
+    .region-trigger{width:100%;padding:4px 0;border:0;background:transparent;color:var(--ink);text-align:left;font-size:14px;font-weight:800;cursor:pointer}
+    .region-trigger:hover{color:var(--teal-deep)}
+    .table-note{margin:17px 0 0;color:var(--muted);font-size:11px;line-height:1.5}
+    .corridor{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(220px,.55fr);margin-top:30px;overflow:hidden}
+    .corridor-copy{padding:30px 35px;background:var(--tint)}
+    .corridor-copy h2{max-width:490px;margin:0;font-size:clamp(28px,3vw,43px);line-height:1.03}
+    .corridor-copy p{max-width:500px;margin:16px 0 0;color:#275d58;font-size:15px;line-height:1.6}
+    .corridor-copy .button{margin-top:21px}
+    .slot{margin:0;display:block;line-height:0;min-height:255px;background:var(--surface);overflow:hidden}
+    .slot img{display:block;width:100%;height:100%;object-fit:cover}
+    
+    @media (max-width:860px){
+      .intro{padding:46px 0 30px}.intro-grid{grid-template-columns:1fr;gap:18px}.lead{font-size:16px}
+      .evidence-grid,.corridor{grid-template-columns:1fr}.map-panel{min-height:405px;padding:27px 22px}.territory-map{height:325px}.data-panel{padding:27px 22px}
+      .region-table th{font-size:9px}.region-table td{padding:12px 5px}.region-table td:nth-child(n+2){font-size:16px}.corridor-copy{padding:29px 25px}.slot{min-height:225px}
+    }
+  </style>
+</head>
+<body>
+  <header class="shell site-header">
+    <a class="brand" href="home.html" aria-label="Alliance Green Energy home">
+      <img src="assets/age-logo.png" alt="Alliance Green Energy">
+    </a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="home.html">Home</a><a href="why-age.html">Why AGE</a><a href="hybrid-energy-hub.html">Hub</a><a href="configurations.html">Configurations</a><a href="grassroots.html">Grassroots</a><a href="impact-growth.html">Impact &amp; Growth</a><a href="build-with-us.html">Build With Us</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="shell intro" aria-labelledby="page-title">
+      <div class="intro-grid">
+        <div>
+          <p class="eyebrow">Our first corridor</p>
+          <h1 id="page-title" class="display">Where AGE starts</h1>
+        </div>
+        <div>
+          <p class="lead">We are beginning where organized transport communities, working vehicles, and practical routes give a community-led energy transition somewhere real to start.</p>
+          <p class="micro-note">Connecting cooperative communities across Luzon and the Visayas.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell evidence" aria-labelledby="screening-title">
+      <div class="card evidence-grid">
+        <div class="map-panel">
+          <div class="panel-title"><span>Regional network</span><span class="map-note">AGE priority corridors</span></div>
+          <svg class="territory-map" viewBox="0 0 620 400" role="img" aria-labelledby="map-title map-desc">
+            <title id="map-title">AGE's regional network in the Philippines</title>
+            <desc id="map-desc">A connected network highlights cooperative energy corridors in Pampanga and Angeles, Pangasinan, Cavite, Tarlac, and Cebu.</desc>
+            <path class="network" d="M196 57 C260 92 198 137 282 166 S214 221 302 253 S280 325 353 351"/>
+            <path class="network" d="M196 57 C160 109 210 144 175 200 S250 253 229 318"/>
+            <path class="network" d="M282 166 C365 188 376 254 353 351"/>
+            <g class="cluster"><circle cx="196" cy="57" r="18"/><circle cx="230" cy="95" r="7"/><circle cx="177" cy="117" r="12"/><circle cx="282" cy="166" r="21"/><circle cx="214" cy="214" r="10"/><circle cx="302" cy="253" r="16"/><circle cx="250" cy="290" r="8"/><circle cx="353" cy="351" r="22"/><circle cx="392" cy="379" r="6"/></g>
+            <g class="marker" data-marker="pangasinan" tabindex="0" role="button" aria-label="Pangasinan cooperative energy corridor"><circle cx="196" cy="57" r="10"/><circle cx="196" cy="57" r="18"/><text class="place-label" x="219" y="53">Pangasinan</text><text class="place-meta" x="219" y="70">Northern Luzon</text></g>
+            <g class="marker" data-marker="tarlac" tabindex="0" role="button" aria-label="Tarlac cooperative energy corridor"><circle cx="177" cy="117" r="10"/><circle cx="177" cy="117" r="18"/><text class="place-label" x="201" y="113">Tarlac</text><text class="place-meta" x="201" y="130">Central Luzon</text></g>
+            <g class="marker" data-marker="pampanga" tabindex="0" role="button" aria-label="Pampanga and Angeles cooperative energy corridor"><circle cx="282" cy="166" r="10"/><circle cx="282" cy="166" r="18"/><text class="place-label" x="306" y="162">Pampanga / Angeles</text><text class="place-meta" x="306" y="179">Northern Luzon</text></g>
+            <g class="marker" data-marker="cavite" tabindex="0" role="button" aria-label="Cavite cooperative energy corridor"><circle cx="214" cy="214" r="10"/><circle cx="214" cy="214" r="18"/><text class="place-label" x="238" y="210">Cavite</text><text class="place-meta" x="238" y="227">Southern Luzon</text></g>
+            <g class="marker" data-marker="cebu" tabindex="0" role="button" aria-label="Cebu cooperative energy corridor"><circle cx="353" cy="351" r="10"/><circle cx="353" cy="351" r="18"/><text class="place-label" x="377" y="347">Cebu</text><text class="place-meta" x="377" y="364">Central Visayas</text></g>
+          </svg>
+        </div>
+        <div class="data-panel">
+          <p class="eyebrow">Priority corridors</p>
+          <h2 id="screening-title">Begin with the routes already holding communities together.</h2>
+          <p class="panel-copy">Five regions where cooperative transport and community energy can create shared momentum.</p>
+          <table class="region-table">
+            <caption>AGE priority corridors</caption>
+            <thead><tr><th scope="col">Priority region</th><th scope="col" colspan="2">Regional opportunity</th></tr></thead>
+            <tbody>
+              <tr data-region="pampanga"><td><button class="region-trigger" type="button" aria-pressed="false">Pampanga / Angeles</button></td><td colspan="2">Connected northern Luzon routes</td></tr>
+              <tr data-region="pangasinan"><td><button class="region-trigger" type="button" aria-pressed="false">Pangasinan</button></td><td colspan="2">Cooperative mobility in northern Luzon</td></tr>
+              <tr data-region="cavite"><td><button class="region-trigger" type="button" aria-pressed="false">Cavite</button></td><td colspan="2">Community connections across southern Luzon</td></tr>
+              <tr data-region="tarlac"><td><button class="region-trigger" type="button" aria-pressed="false">Tarlac</button></td><td colspan="2">Central Luzon transport links</td></tr>
+              <tr data-region="cebu"><td><button class="region-trigger" type="button" aria-pressed="false">Cebu</button></td><td colspan="2">Central Visayas energy access</td></tr>
+            </tbody>
+          </table>
+          <p class="table-note">Connected partnerships. Stronger routes. Greater community opportunity.</p>
+        </div>
+      </div>
+      <div class="card corridor">
+        <div class="corridor-copy">
+          <p class="eyebrow">From route to rollout</p>
+          <h2 class="display">The transition begins in the daily movement of people, goods, and livelihoods.</h2>
+          <p>AGE will shape local energy solutions around the routes transport workers already know—linking community needs, practical infrastructure, and a cleaner ride.</p>
+          <a class="button" href="build-with-us.html">Build with AGE</a>
+        </div>
+        <figure class="slot">
+          <img src="assets/mobility.png" alt="Philippine urban-to-rural mobility corridor with a public utility jeepney and tricycles on a working road">
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-grid">
+      <div><div class="footer-brand">Alliance Green Energy</div><p class="footer-copy">Energy transition, built with communities.</p></div>
+      <p class="copyright">© 2026 AGE.</p>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const rows = [...document.querySelectorAll('[data-region]')];
+      const markers = [...document.querySelectorAll('[data-marker]')];
+      const setLinked = (region, persist) => {
+        rows.forEach((row) => {
+          const active = row.dataset.region === region;
+          row.classList.toggle('is-linked', active);
+          row.querySelector('button').setAttribute('aria-pressed', String(active && persist));
+        });
+        markers.forEach((marker) => marker.classList.toggle('is-linked', marker.dataset.marker === region));
+      };
+      const clearLinked = () => setLinked('', false);
+      rows.forEach((row) => {
+        row.addEventListener('mouseenter', () => setLinked(row.dataset.region, false));
+        row.addEventListener('mouseleave', clearLinked);
+        row.querySelector('button').addEventListener('focus', () => setLinked(row.dataset.region, false));
+        row.querySelector('button').addEventListener('blur', clearLinked);
+        row.querySelector('button').addEventListener('click', () => setLinked(row.dataset.region, true));
+      });
+      markers.forEach((marker) => {
+        marker.addEventListener('mouseenter', () => setLinked(marker.dataset.marker, false));
+        marker.addEventListener('mouseleave', clearLinked);
+        marker.addEventListener('focus', () => setLinked(marker.dataset.marker, false));
+        marker.addEventListener('blur', clearLinked);
+      });
+    })();
+  </script>
+<script src="site-nav.js"></script></body>
+</html>

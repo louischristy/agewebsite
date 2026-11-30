@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alliance Green Energy — Energy transition, built with communities.</title>
+<style>:root{--teal:#12A594;--teal-deep:#0C5856;--teal-ink:#063F3F;--tint:#E0F8F3;--orange:#F76B15;--ink:#21201C;--muted:#6A716C;--paper:#FDFDFC;--surface:#F7F9F8;--line:#DDE7E2;--serif:Georgia,"Times New Roman",serif;--sans:Inter,Arial,sans-serif;--max:1240px;--pad:clamp(24px,5vw,84px);--shadow:0 18px 48px rgba(6,63,63,.12);--radius:20px;--caps:.12em}</style>
+<style id="skywork-design-shared">*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.55}a{color:inherit;text-decoration:none}.shell{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}.site-header{height:86px;display:flex;align-items:center;justify-content:space-between;gap:24px;border-bottom:1px solid rgba(255,255,255,.18);position:relative;z-index:5}.brand{display:flex;align-items:center}.brand img{width:175px;height:auto;display:block}.nav{display:flex;align-items:center;gap:25px;font-size:12px;font-weight:700;letter-spacing:.055em;text-transform:uppercase}.nav a{opacity:.78;padding:10px 0;border-bottom:2px solid transparent;transition:.2s}.nav a:hover,.nav a:focus-visible,.nav a[aria-current=page]{opacity:1;border-color:var(--orange);outline:none}.button{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 21px;border:1px solid var(--teal);background:var(--teal);color:#fff;font:700 12px var(--sans);letter-spacing:.07em;text-transform:uppercase;transition:.2s;cursor:pointer}.button:hover,.button:focus-visible{background:var(--teal-deep);border-color:var(--teal-deep);transform:translateY(-2px);outline:none}.button.alt{background:transparent;color:var(--teal-deep);border-color:currentColor}.eyebrow{font-size:11px;line-height:1.2;font-weight:800;letter-spacing:var(--caps);text-transform:uppercase;color:var(--orange)}h1,h2,h3,p{margin-top:0}.display{font-family:var(--serif);font-weight:400;letter-spacing:-.045em;line-height:.94}.lead{font-size:18px;line-height:1.6;color:var(--muted);max-width:570px}.card{background:#fff;border:1px solid var(--line);box-shadow:0 8px 24px rgba(6,63,63,.05);border-radius:var(--radius)}.site-footer{padding:30px var(--pad);background:var(--teal-ink);color:#fff;font-size:12px}.footer-inner{max-width:var(--max);margin:auto;display:flex;justify-content:space-between;gap:20px;align-items:center}.footer-mark{color:#9BEADD;font-weight:800;letter-spacing:.08em;text-transform:uppercase}@media(max-width:860px){.site-header{height:72px}.nav{gap:12px;font-size:10px}.nav a:nth-child(3),.nav a:nth-child(4){display:none}.brand img{width:132px;height:auto}.shell{padding:0 24px}.footer-inner{display:block}.footer-inner>*+*{margin-top:10px}}</style>
+<style>
+  .site-header{color:#fff;border-color:rgba(255,255,255,.16)}
+  .hero{background:var(--teal-ink);color:#fff;overflow:hidden}
+  .hero-grid{max-width:1440px;margin:auto;display:grid;grid-template-columns:58% 42%;min-height:534px}
+  .hero-copy{padding:86px 7vw 72px max(var(--pad),calc((100vw - var(--max))/2 + var(--pad)));align-self:center;position:relative;z-index:2}
+  .hero .eyebrow{color:#9beadd;margin-bottom:22px}
+  .hero-title{font-size:clamp(50px,5vw,78px);line-height:1.04;letter-spacing:-.035em;max-width:670px;margin-bottom:25px}
+  .hero .lead{color:#d0ebe7;margin-bottom:32px}
+  .actions{display:flex;flex-wrap:wrap;gap:13px}
+  .hero .button{border-color:var(--orange);background:var(--orange)}
+  .hero .button:hover,.hero .button:focus-visible{background:#d9580c;border-color:#d9580c}
+  .hero .button.alt{background:transparent;color:#fff;border-color:#a8d9d2}
+  .hero .button.alt:hover,.hero .button.alt:focus-visible{background:#fff;color:var(--teal-ink);border-color:#fff}
+  .hero-visual{margin:0;min-height:100%;position:relative;background:#0b7069;overflow:hidden}
+  .hero-visual img{width:100%;height:100%;min-height:534px;display:block;object-fit:cover;object-position:62% center}
+  .hero-visual figcaption{position:absolute;right:28px;bottom:23px;margin:0;color:#fff;font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;text-shadow:0 1px 8px rgba(0,0,0,.35)}
+  .proof{background:#fff;border-bottom:1px solid var(--line);padding:31px var(--pad)}
+  .proof-inner{max-width:var(--max);margin:auto;display:flex;align-items:center;gap:27px}
+  .proof-mark{width:45px;height:4px;background:var(--orange);flex:0 0 auto}
+  .proof p{margin:0;font:400 clamp(22px,2.5vw,34px)/1.2 var(--serif);letter-spacing:-.025em;color:var(--teal-ink)}
+  .paths{padding:90px var(--pad) 102px;background:var(--surface)}
+  .section-head{max-width:750px;margin:0 auto 43px;text-align:center}
+  .section-head h2{font:400 clamp(35px,4vw,53px)/1.07 var(--serif);letter-spacing:-.035em;color:var(--teal-ink);margin:13px 0 0}
+  .path-grid{max-width:var(--max);margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .path{padding:31px 29px 26px;min-height:284px;display:flex;flex-direction:column;border-top:5px solid var(--teal)}
+  .path:nth-child(2){border-top-color:var(--orange)}
+  .path:nth-child(3){border-top-color:var(--teal-deep)}
+  .path-num{font:800 11px var(--sans);letter-spacing:var(--caps);color:var(--teal);margin-bottom:40px}
+  .path:nth-child(2) .path-num{color:var(--orange)}
+  .path h3{font:400 29px/1.05 var(--serif);letter-spacing:-.03em;color:var(--teal-ink);margin-bottom:15px}
+  .path p{font-size:15px;color:var(--muted);margin-bottom:22px}
+  .path a{font-size:12px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--teal-deep);margin-top:auto;display:inline-flex;align-items:center;gap:8px}
+  .path a span{font-size:18px;line-height:0;transition:transform .2s}
+  .path a:hover span,.path a:focus-visible span{transform:translateX(5px)}
+  .path a:focus-visible{outline:2px solid var(--orange);outline-offset:4px}
+  .member{max-width:var(--max);margin:0 auto;padding:94px 0;display:grid;grid-template-columns:42% 1fr;gap:clamp(38px,7vw,112px);align-items:center}
+  .member-visual{margin:0;aspect-ratio:4/3;border-radius:0 var(--radius) var(--radius) var(--radius);overflow:hidden;background:var(--tint)}
+  .member-visual img{width:100%;height:100%;display:block;object-fit:cover;object-position:center}
+  .member-copy h2{font:400 clamp(38px,4vw,57px)/1.06 var(--serif);letter-spacing:-.04em;color:var(--teal-ink);max-width:560px;margin:12px 0 23px}
+  .member-copy .lead{font-size:17px;margin-bottom:29px}
+  .member-copy .button{margin-top:2px}
+  .member-copy .button:focus-visible{outline:3px solid var(--orange);outline-offset:4px}
+  @media(max-width:860px){
+    .hero-grid{grid-template-columns:1fr;min-height:auto}
+    .hero-copy{padding:64px 24px 54px}
+    .hero-title{font-size:clamp(43px,13vw,64px);line-height:1.08;letter-spacing:-.03em}
+    .hero-visual{min-height:auto;aspect-ratio:16/9}
+    .hero-visual img{min-height:0}
+    .proof{padding:27px 24px}.proof-inner{gap:18px}.proof p{font-size:26px}
+    .paths{padding:66px 24px}.path-grid{grid-template-columns:1fr;gap:15px}.path{min-height:0}.path-num{margin-bottom:22px}
+    .member{padding:70px 24px;grid-template-columns:1fr;gap:32px}.member-copy{order:-1}.member-copy h2{font-size:43px;line-height:1.1;letter-spacing:-.03em}
+  }
+</style>
+</head>
+<body id="top">
+<div class="hero">
+<header class="shell site-header"><a class="brand" href="home.html" aria-label="Alliance Green Energy home"><img src="assets/age-logo.png" alt="Alliance Green Energy"></a><nav class="nav" aria-label="Primary"><a data-nav-key="home" href="home.html" aria-current="page">Home</a><a data-nav-key="why-now" href="why-age.html">Why AGE</a><a data-nav-key="hybrid-hub" href="hybrid-energy-hub.html">Hub</a><a data-nav-key="configurations" href="configurations.html">Configurations</a><a data-nav-key="grassroots" href="grassroots.html">Grassroots</a><a data-nav-key="impact-growth" href="impact-growth.html">Impact &amp; Growth</a><a data-nav-key="build-with-us" href="build-with-us.html">Build With Us</a></nav></header>
+<main id="home">
+  <section class="hero-grid" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="eyebrow">Powered by Istasyong Pinoy</p>
+      <h1 class="display hero-title" id="hero-title">Energy transition,<br>built with communities.</h1>
+      <p class="lead">We build dependable, cleaner energy systems around the people who keep the Philippines moving—so every route, livelihood and community can move forward together.</p>
+      <div class="actions">
+        <a class="button" href="#build-with-us">Build with AGE</a>
+        <a class="button alt" href="#hybrid-hub">Explore the hybrid hub</a>
+      </div>
+    </div>
+    <figure class="hero-visual">
+      <img src="assets/home-hero.png" alt="Filipino cooperative transport workers at a clean hybrid energy hub at dawn">
+      <figcaption>Community-powered infrastructure</figcaption>
+    </figure>
+  </section>
+  <section class="proof" aria-label="Cooperative proof point">
+    <div class="proof-inner"><span class="proof-mark" aria-hidden="true"></span><p>Cooperatives are the economic engine of the Philippines.</p></div>
+  </section>
+  <section class="paths" id="why-now" aria-labelledby="paths-title">
+    <div class="section-head">
+      <p class="eyebrow">A practical pathway</p>
+      <h2 id="paths-title">Built for the next shift—and the one after that.</h2>
+    </div>
+    <div class="path-grid">
+      <article class="path card">
+        <span class="path-num">01 / Keep moving</span>
+        <h3>Reliable access today</h3>
+        <p>Cleaner power and predictable charging where cooperatives already work, without asking members to wait for tomorrow.</p>
+        <a href="#hybrid-hub">How the hub works <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="path card">
+        <span class="path-num">02 / Build ahead</span>
+        <h3>Transition-ready infrastructure</h3>
+        <p>Hybrid hubs are designed to meet current needs while creating a smarter platform for the energy system ahead.</p>
+        <a href="#impact-growth">See the long view <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="path card">
+        <span class="path-num">03 / Share the return</span>
+        <h3>Value held locally</h3>
+        <p>Ownership, capability and economic upside stay close to the drivers, families and places powering the change.</p>
+        <a href="#grassroots">Meet the model <span aria-hidden="true">→</span></a>
+      </article>
+    </div>
+  </section>
+  <section class="member" id="grassroots" aria-labelledby="member-title">
+    <figure class="member-visual">
+      <img src="assets/home-member.png" alt="A Philippine tricycle driver and cooperative member at work">
+    </figure>
+    <div class="member-copy">
+      <p class="eyebrow">The power stays close</p>
+      <h2 id="member-title">The people on the route should have a stake in where it goes.</h2>
+      <p class="lead">AGE works alongside transport cooperatives to make energy infrastructure something communities can use, shape and benefit from.</p>
+      <a class="button alt" href="#build-with-us">Work with your cooperative</a>
+    </div>
+  </section>
+  <section class="proof" aria-label="Operations and transportation">
+    <div class="proof-inner"><span class="proof-mark" aria-hidden="true"></span><p><a href="age-logistics.html" style="text-decoration:underline;text-decoration-color:#F76B15;text-underline-offset:5px">Explore the AGE logistics network and Istasyong Pinoy fleet →</a></p></div>
+  </section>
+  <section id="hybrid-hub" hidden aria-label="Hybrid hub"></section>
+  <section id="impact-growth" hidden aria-label="Impact and growth"></section>
+  <section id="build-with-us" hidden aria-label="Build with us"></section>
+</main>
+</div>
+<footer class="site-footer"><div class="footer-inner"><span class="footer-mark">Alliance Green Energy</span><span>Energy transition, built with communities.</span><span>© 2026 AGE</span></div></footer>
+<script src="site-nav.js"></script></body>
+</html>
